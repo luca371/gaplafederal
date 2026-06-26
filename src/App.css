@@ -1,38 +1,280 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: #eef1f5;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app-container {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  background: #eef1f5;
+}
+
+.site {
+  width: 100%;
+  max-width: 960px;
+  background: #ffffff;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.site-header {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 22px 40px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.seal-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.country-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.dept-name {
+  font-size: 0.78rem;
+  color: #b8bccc;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin-top: 2px;
+}
+
+.ref-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.ref-label {
+  font-size: 0.7rem;
+  color: #b8bccc;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ref-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* Nav */
+.site-nav {
+  background: #f4f5f8;
+  border-bottom: 1px solid #ddd;
+  padding: 14px 40px;
+  display: flex;
+  gap: 30px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  font-size: 0.85rem;
+  color: #555;
+  flex-wrap: wrap;
+}
+
+/* Main */
+.site-main {
+  padding: 45px 40px 30px;
+}
+
+.status-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2e7d32;
+}
+
+.site-main h1 {
+  font-size: 1.9rem;
+  color: #1a1a2e;
+  margin-bottom: 18px;
+}
+
+.intro-text {
+  font-size: 1.02rem;
+  color: #333;
+  line-height: 1.75;
+  margin-bottom: 35px;
+  max-width: 720px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.info-card {
+  background: #f8f9fb;
+  border: 1px solid #e3e5ea;
+  border-radius: 4px;
+  padding: 16px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.info-card h3 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  font-size: 0.92rem;
+  color: #1a1a2e;
+  font-weight: 600;
+}
+
+.benefits-section,
+.next-steps {
+  margin-bottom: 40px;
+  border-top: 1px solid #e3e5ea;
+  padding-top: 30px;
+}
+
+.benefits-section h2,
+.next-steps h2 {
+  font-size: 1.3rem;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+}
+
+.benefits-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.benefits-list li {
+  font-size: 0.98rem;
+  color: #333;
+  line-height: 1.5;
+  padding-left: 22px;
+  position: relative;
+}
+
+.benefits-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: #d4af37;
+}
+
+.next-steps p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 22px;
+  max-width: 650px;
+}
+
+.next-button {
+  background: #1a1a2e;
   color: white;
+  border: none;
+  padding: 14px 38px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
-.App-link {
-  color: #61dafb;
+.next-button:hover {
+  background: #d4af37;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* Footer */
+.site-footer {
+  margin-top: auto;
+  background: #1a1a2e;
+  color: #b8bccc;
+  text-align: center;
+  padding: 18px;
+  font-size: 0.8rem;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Surprise page */
+.alert-header {
+  background: #1a1a2e;
+}
+
+.surprise-main {
+  text-align: center;
+  padding: 70px 40px;
+}
+
+.surprise-image {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 32px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.surprise-text {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.surprise-subtext {
+  font-size: 1.2rem;
+  color: #555;
+  font-weight: normal;
+}
+
+@media (max-width: 700px) {
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
